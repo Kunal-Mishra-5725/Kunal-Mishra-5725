@@ -126,16 +126,17 @@ An intelligent obstacle-detection and safety system combining computer vision wi
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   51 mins             █████████████████████████   100.00 % 
+Python                   1 hr 18 mins        ████████████████████████░   94.97 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
 
 🔥 Editors: 
-Zed                      51 mins             █████████████████████████   100.00 % 
+Zed                      1 hr 22 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Fastapi                  51 mins             █████████████████████████   100.00 % 
+Fastapi                  1 hr 22 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    51 mins             █████████████████████████   100.00 % 
+Linux                    1 hr 22 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
