@@ -126,16 +126,18 @@ An intelligent obstacle-detection and safety system combining computer vision wi
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    11 mins             █████████████████████████   100.00 % 
+Other                    11 mins             █████████████████░░░░░░░░   67.32 % 
+JSON                     5 mins              ████████░░░░░░░░░░░░░░░░░   32.68 % 
 
 🔥 Editors: 
-Zed                      11 mins             █████████████████████████   100.00 % 
+Zed                      16 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-README.md                11 mins             █████████████████████████   100.00 % 
+README.md                11 mins             █████████████████░░░░░░░░   67.32 % 
+HydroNet                 5 mins              ████████░░░░░░░░░░░░░░░░░   32.68 % 
 
 💻 Operating System: 
-Linux                    11 mins             █████████████████████████   100.00 % 
+Linux                    16 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
