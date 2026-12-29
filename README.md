@@ -126,16 +126,18 @@ An intelligent obstacle-detection and safety system combining computer vision wi
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 24 mins             ████████████████░░░░░░░░░   64.62 % 
+JavaScript               12 mins             ████████░░░░░░░░░░░░░░░░░   31.79 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Zed                      38 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+HydroNet                 38 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    38 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
