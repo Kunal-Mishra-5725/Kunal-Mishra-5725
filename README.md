@@ -126,26 +126,27 @@ An intelligent obstacle-detection and safety system combining computer vision wi
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 24 mins             ████████████████░░░░░░░░░   64.62 % 
-JavaScript               12 mins             ████████░░░░░░░░░░░░░░░░░   31.79 % 
-JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Markdown                 30 mins             ████████████████░░░░░░░░░   65.35 % 
+JavaScript               12 mins             ███████░░░░░░░░░░░░░░░░░░   26.02 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 
 🔥 Editors: 
-Zed                      38 mins             █████████████████████████   100.00 % 
+Zed                      47 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-HydroNet                 38 mins             █████████████████████████   100.00 % 
+HydroNet                 47 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    38 mins             █████████████████████████   100.00 % 
+Linux                    47 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               7 repos             ██████████░░░░░░░░░░░░░░░   38.89 % 
-CSS                      4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+JavaScript               8 repos             ███████████░░░░░░░░░░░░░░   44.44 % 
 Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+CSS                      3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
 Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 Dockerfile               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 ```
