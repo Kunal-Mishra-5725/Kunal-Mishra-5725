@@ -126,19 +126,20 @@ An intelligent obstacle-detection and safety system combining computer vision wi
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 30 mins             ████████████████░░░░░░░░░   65.35 % 
-JavaScript               12 mins             ███████░░░░░░░░░░░░░░░░░░   26.02 % 
-Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
-JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Markdown                 41 mins             ████████████████░░░░░░░░░   62.68 % 
+JavaScript               12 mins             █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Python                   8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
 
 🔥 Editors: 
-Zed                      47 mins             █████████████████████████   100.00 % 
+Zed                      1 hr 6 mins         █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-HydroNet                 47 mins             █████████████████████████   100.00 % 
+HydroNet                 1 hr 6 mins         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    47 mins             █████████████████████████   100.00 % 
+Linux                    1 hr 6 mins         █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
